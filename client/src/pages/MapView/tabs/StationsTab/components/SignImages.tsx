@@ -42,16 +42,20 @@ function SignImages({
               width="4px"
             />
             <ZoomableImage
-              alt=""
-              fallback="tabler:photo"
-              fit="contain"
               height="100%"
               r="sm"
-              src={imageKey ? forgeAPI.getMedia({ key: imageKey }) : undefined}
               style={{
                 alignSelf: 'stretch'
               }}
               width="100%"
+              imageProps={{
+                alt: '',
+                fallbackIcon: 'tabler:photo',
+                fit: 'contain',
+                src: imageKey
+                  ? forgeAPI.getMedia({ key: imageKey })
+                  : undefined
+              }}
             />
           </Flex>
         )
