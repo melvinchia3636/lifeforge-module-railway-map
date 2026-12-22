@@ -74,7 +74,7 @@ const deleteSignMutation = useMutation(
       </Flex>
       <Image
         alt=""
-        fallback="tabler:photo"
+        fallbackIcon="tabler:photo"
         fit="contain"
         flexShrink="0"
         overflow="hidden"
