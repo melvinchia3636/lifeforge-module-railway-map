@@ -99,6 +99,12 @@ Locale files are included for:
 </p>
 
 <p align="center">
+  <img src="screenshots/stations-grid.png" alt="Klang Valley station grid filtered to the Shah Alam Line and sorted by station code, showing sign photos and SA codes" width="100%" />
+  <br />
+  <sub><strong>Station grid</strong> — filter by line and scan sign photos by station code</sub>
+</p>
+
+<p align="center">
   <img src="screenshots/upload-sign.png" alt="Upload Station Sign dialog with a Glenmarie station photo, four draggable corner points, and a magnified loupe" width="100%" />
   <br />
   <sub><strong>Upload station sign</strong> — drag four corners with a magnifier to straighten the photo</sub>
