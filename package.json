@@ -8,7 +8,7 @@
   "version": "0.0.12",
   "type": "module",
   "author": "melvinchia3636 <melvinchia623600@gmail.com>",
-  "description": "The ultimate map for MRT and LRT in Malaysia and Singapore",
+  "description": "Fuel your railway fever. Any network, any country.",
   "license": "MIT",
   "scripts": {
     "typecheck": "pnpm run typecheck:client && pnpm run typecheck:server",

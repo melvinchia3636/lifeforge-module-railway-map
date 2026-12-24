@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://api.iconify.design/uil/subway.svg?color=%23A9D066" alt="Railway Map icon" width="80" height="80" />
   <h1>Railway Map</h1>
-  <p><strong>The ultimate map for MRT and LRT in Malaysia and Singapore.</strong></p>
+  <p><strong>Fuel your railway fever. Any network, any country.</strong></p>
   <p>
     <img alt="Category: Collectibles" src="https://img.shields.io/badge/CATEGORY-COLLECTIBLES-A9D066?style=for-the-badge&labelColor=181818" />
     <img alt="4 languages supported" src="https://img.shields.io/badge/I18N-4%20LANGUAGES-A9D066?style=for-the-badge&labelColor=181818" />
@@ -20,17 +20,17 @@
 
 ## Highlights
 
+### 🌏 Any network, any country
+
+Upload your own railway map data as JSON — lines, station positions, labels, and codes — and explore it on the same interactive map. No region is hardcoded.
+
 ### 🗺️ Your whole network at a glance
 
 Explore a smooth D3 route map with pan and zoom, coloured lines, station codes, and live station search that flies straight to any stop.
 
-### 🚉 A station directory built for collecting
+### 🚉 Stations and sign collecting
 
-Browse stations in list or grid view, filter by line, sort by name or code, and see your station sign photos right beside each stop.
-
-### 📸 Collect and straighten station signs
-
-Upload a photo for any station code, drag four corners with a magnified loupe to correct perspective, and keep both the original and cropped versions.
+Browse stations in list or grid view, filter by line, sort by name or code, upload sign photos, and straighten them with a four-corner perspective editor.
 
 ### 📊 Track line completion
 
@@ -69,6 +69,7 @@ See an overall collection percentage, a coverage map, and per-line progress bars
 
 ### Map library & import
 
+- Bring your own map data: there is no built-in limit to Malaysia or Singapore, or to any single region.
 - Library page showing each map's preview, country flag, name, line count, and station count.
 - Create a map by entering its name and country and importing a JSON file with `mrtLines` and `mrtStations`.
 - Map previews are generated automatically from the imported lines and stations.
@@ -117,7 +118,7 @@ Locale files are included for:
 
 ## Good to know
 
-- **Maps are imported.** The module does not bundle transit maps; create a map by uploading JSON with `mrtLines` and `mrtStations`.
+- **Maps are user-imported.** The module is not limited to Malaysia or Singapore: upload JSON with `mrtLines` and `mrtStations` for any railway network or country. No transit maps are bundled.
 - **Sign photos are processed with ImageMagick.** Perspective correction and brightness/white-balance normalization use the `magick` CLI on the server.
 - **Signs are tracked per station code.** Interchange stations can have multiple codes and therefore multiple sign photos.
 - **Stored with LifeForge.** Map definitions, station names, and sign metadata live in your LifeForge database; sign images use your LifeForge file storage.
