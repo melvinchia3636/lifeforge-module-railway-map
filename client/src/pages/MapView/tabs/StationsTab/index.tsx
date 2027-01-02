@@ -6,10 +6,7 @@ import { useRailwayMapContext } from '@/providers/RailwayMapProvider'
 import { filterStationCode } from '@/utils/filterStationCode'
 
 import StationsTabHeader from './components/StationsTabHeader'
-import {
-  StationsTabProvider,
-  useStationsTabContext
-} from './contexts/StationsTabContext'
+import { StationsTabProvider } from './contexts/StationsTabContext'
 import useFilter from './hooks/useFilter'
 import StationGridItem from './components/StationGridItem'
 import StationListItem from './components/StationListItem'
@@ -26,7 +23,6 @@ export const ViewMode = createViewMode({
 
 function StationsTabContent() {
   const { map } = useRailwayMapContext()
-  const { stationSignMap } = useStationsTabContext()
   const { searchQuery, line: lineFilter, sort } = useFilter()
 
   const sorted = useMemo(() => {
@@ -73,7 +69,6 @@ function StationsTabContent() {
             getItemKey={station => station.id}
             itemMinWidth={Number.MAX_SAFE_INTEGER}
             items={sorted}
-            remeasureKey={stationSignMap}
             renderItem={station => <StationListItem station={station} />}
           />
         </Box>
@@ -85,7 +80,6 @@ function StationsTabContent() {
             getItemKey={station => station.id}
             itemMinWidth={300}
             items={sorted}
-            remeasureKey={stationSignMap}
             renderItem={station => <StationGridItem station={station} />}
           />
         </Box>
